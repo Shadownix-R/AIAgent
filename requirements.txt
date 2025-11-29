@@ -1,0 +1,9 @@
+# cSpell:ignore groq,langgraph,langchain,ipykernel,python-dotenv,langchain-groq,langchain-tavily,uvicorn,fastapi
+langgraph
+langchain
+ipykernel
+langchain-groq
+python-dotenv
+uvicorn
+fastapi
+python-multipart
